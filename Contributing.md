@@ -12,5 +12,5 @@
   silent overwrite, explicit network actions only.
 - Update the user part of this wiki in the same change as any visible behaviour, and
   `docs/STATUS.md` after meaningful milestones.
-- Report bugs and ideas in the [issues](https://git.moix.me/acelith/Chronexus/issues).
+- Report bugs and ideas in the [issues](https://github.com/Acelith/Chronexus/issues).
   Never attach personal backups.

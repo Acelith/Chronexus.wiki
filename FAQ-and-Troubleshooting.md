@@ -12,7 +12,7 @@ Your text is still in the editor. Press *Save now*; if it keeps failing, create 
 from *Backup and restore* and report the message.
 
 **Windows or macOS refuses to open the app.**
-Chronexus has no paid signing certificate. See [Getting started](Getting-Started).
+Chronexus has no paid signing certificate. See [Getting started](Getting-Started.md).
 
 **The sharing status says "waiting to be sent".**
 Your change is saved on this computer and will be sent at the next synchronization (or
@@ -32,5 +32,5 @@ The assistant only runs on a supported graphics card; it never falls back to the
 The rest of Chronexus works without it.
 
 **Where do I report a problem?**
-In the [issues](https://git.moix.me/acelith/Chronexus/issues). Never attach your personal
+In the [issues](https://github.com/Acelith/Chronexus/issues). Never attach your personal
 backups or notes.
